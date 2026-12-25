@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>行動予定表</title>
 <meta name="theme-color" content="#ffffff">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -496,7 +496,7 @@ button:active{transform:scale(.97)}
 @keyframes spBar{to{transform:scaleX(1)}}
 @media (prefers-reduced-motion:reduce){#splash *{animation-duration:.01s!important;animation-delay:0s!important}}
 </style>
-</head>
+<style>html,body,button,.nb,#nav *{touch-action:manipulation}</style></head>
 <body data-sec="cal">
 <div id="splash" aria-hidden="true"><div class="sp-w"><div class="sp-a"><span style="--i:0">E</span><span style="--i:1">M</span><span style="--i:2">I</span><span style="--i:3">H</span><span style="--i:4">O</span><span style="--i:5">’</span><span style="--i:6">s</span></div><div class="sp-l"></div><div class="sp-b">schedule management</div></div><div class="sp-y">2026</div><div class="sp-n" id="sp-n">000</div><div class="sp-bar"><i></i></div></div>
 <script>(function(){var el=document.getElementById('splash');if(!el)return;var done=false;function end(){if(done)return;done=true;el.classList.add('out');setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el)},800)}var yy=el.querySelector('.sp-y');if(yy)yy.textContent=new Date().getFullYear();var n=document.getElementById('sp-n'),t0=Date.now()+400,D=2700;function ez(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}function tick(){if(done||!n)return;var x=Math.min(1,Math.max(0,(Date.now()-t0)/D));n.textContent=('00'+Math.round(ez(x)*100)).slice(-3);if(x<1)requestAnimationFrame(tick)}requestAnimationFrame(tick);setTimeout(end,3600);el.addEventListener('click',end)})();</script>
@@ -1699,5 +1699,5 @@ loadLocal();render(false);
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 if('serviceWorker' in navigator&&location.protocol!=='file:'){addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})})}
 </script>
-</body>
+<script>["gesturestart","gesturechange","gestureend"].forEach(function(e){document.addEventListener(e,function(x){x.preventDefault()})});var _lt=0;document.addEventListener("touchend",function(x){var n=Date.now();if(n-_lt<350)x.preventDefault();_lt=n},{passive:false});</script></body>
 </html>
