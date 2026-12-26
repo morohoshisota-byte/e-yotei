@@ -587,10 +587,14 @@ input,textarea,select{border-radius:0!important}
 .rxpk button{font-size:26px;padding:4px 6px;background:none}
 .rxpop{position:absolute;left:50%;top:45%;font-size:84px;line-height:1;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.3);animation:rxPop .85s ease-out forwards;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25))}
 @keyframes rxPop{0%{opacity:0;transform:translate(-50%,-50%) scale(.3)}25%{opacity:1;transform:translate(-50%,-50%) scale(1.25)}55%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-62%) scale(1.1)}}
-</style></head>
+</style><style id="sp15">#splash{background:#fff!important;transition:opacity .4s ease!important}
+.sp1{text-align:center;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#000;opacity:0;transform:translateY(6px);animation:sp1in .55s .05s ease forwards}
+.sp1 b{display:block;font-size:clamp(44px,14vw,58px);font-weight:800;letter-spacing:.1em;padding-left:.1em;line-height:1}
+.sp1 span{display:block;margin-top:12px;font-size:clamp(11px,3.2vw,13px);font-weight:500;letter-spacing:.16em;padding-left:.16em}
+@keyframes sp1in{to{opacity:1;transform:none}}</style></head>
 <body data-sec="cal">
-<div id="splash" aria-hidden="true"><div class="sp-w"><div class="sp-a"><span style="--i:0">E</span><span style="--i:1">M</span><span style="--i:2">I</span><span style="--i:3">H</span><span style="--i:4">O</span><span style="--i:5">’</span><span style="--i:6">s</span></div><div class="sp-l"></div><div class="sp-b">schedule management</div></div><div class="sp-y">2026</div><div class="sp-n" id="sp-n">000</div><div class="sp-bar"><i></i></div></div>
-<script>(function(){var el=document.getElementById('splash');if(!el)return;var done=false;function end(){if(done)return;done=true;el.classList.add('out');setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el)},800)}var yy=el.querySelector('.sp-y');if(yy)yy.textContent=new Date().getFullYear();var n=document.getElementById('sp-n'),t0=Date.now()+400,D=2700;function ez(x){return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}function tick(){if(done||!n)return;var x=Math.min(1,Math.max(0,(Date.now()-t0)/D));n.textContent=('00'+Math.round(ez(x)*100)).slice(-3);if(x<1)requestAnimationFrame(tick)}requestAnimationFrame(tick);setTimeout(end,3600);el.addEventListener('click',end)})();</script>
+<div id="splash" aria-hidden="true"><div class="sp1"><b>EMIHO</b><span>schedule management</span></div></div>
+<script>(function(){var el=document.getElementById('splash');if(!el)return;var done=false;function end(){if(done)return;done=true;el.classList.add('out');setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el)},500)}setTimeout(end,1100);el.addEventListener('click',end)})();</script>
 <div id="bg" aria-hidden="true"></div>
 <header class="top">
   <div class="r1">
